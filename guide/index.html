@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>User guide — BT Sync Terminal</title>
+  <style>:root{color-scheme:dark}body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#04160C;color:#E7F6EA;margin:0;line-height:1.6}main{max-width:44rem;margin:0 auto;padding:2rem 1.25rem 4rem}h1,h2{color:#BEFF4A}a{color:#BEFF4A}code{color:#5AD670;font-family:ui-monospace,Menlo,Consolas,monospace}.eyebrow{color:#9FD3A8;font-size:.9rem;letter-spacing:.04em;text-transform:uppercase}.meta{color:#C6E6CC}.button{display:inline-block;border:1px solid #BEFF4A;border-radius:8px;padding:.5rem 1rem;text-decoration:none;margin-right:.5rem}</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow"><a href="../">BT Sync Terminal</a></p>
+  <h1>BT Sync Terminal user guide</h1>
+  <p>BT Sync Terminal serves this phone’s time to Bluetooth microcontrollers and includes a terminal for sending commands. It can keep several devices connected in the background. Automatic time push is on by default.</p>
+
+  <h2>Add a device</h2>
+  <ul>
+    <li><strong>Classic Bluetooth modules (HC-05, HC-06, ESP32 Classic):</strong> pair the module in Android Bluetooth settings first (factory HC-05 / HC-06 modules use PIN 1234 and 9600 baud), then tap to add it in the app.</li>
+    <li><strong>Bluetooth Low Energy boards (ESP32, HM-10, Nordic UART):</strong> tap <strong>Scan BLE devices</strong> and add the board from the list.</li>
+  </ul>
+
+  <h2>Time sync</h2>
+  <p>Tap <strong>Sync now</strong> to send the time. With push time on, the phone sets the clock when it connects and again every hour. A board can also ask for the time at any moment. A background service keeps reconnecting, including after the phone restarts once the app has been opened.</p>
+
+  <h2>Bluetooth terminal</h2>
+  <p>Open <strong>Bluetooth terminal</strong>, pick a saved or paired device, and send a command. You can pause automatic time replies for that device only.</p>
+
+  <h2>Commands</h2>
+  <ul>
+    <li><code>T</code> or <code>TIME</code>: time as <code>T hh:mm:ss</code></li>
+    <li><code>D</code> or <code>DATE</code>: date as <code>D YYYY-MM-DD, Dow</code></li>
+    <li><code>A</code>, <code>ALL</code>, or <code>NOW</code>: date, weekday, time, offset, and Unix seconds</li>
+    <li><code>U</code>, <code>EPOCH</code>, or <code>UNIX</code>: Unix seconds</li>
+    <li><code>Z</code>, <code>ZONE</code>, <code>TZ</code>, or <code>OFFSET</code>: UTC offset as <code>Z ±HH:MM</code></li>
+  </ul>
+  <p>Each reply ends with a newline.</p>
+
+  <h2>Permissions</h2>
+  <p>Bluetooth is needed to reach your boards. On Android 13 and newer, notifications keep the background sync visible. On Android 11 and older, location is requested only so the system can list BLE devices. Nothing is collected or sent off this phone except an optional tip you choose to pay through Google Play.</p>
+
+  <h2>Support the developer</h2>
+  <p>Tips are optional. A tip unlocks nothing, and every feature stays free. You can tip more than once. Google Play shows the price for your country.</p>
+
+  <p><a href="../privacy/">Privacy policy</a></p>
+  <p>Contact: <a href="mailto:cctechllc9@gmail.com">cctechllc9@gmail.com</a></p>
+</main>
+</body>
+</html>
