@@ -24,6 +24,18 @@
   <h2>Bluetooth terminal</h2>
   <p>Open <strong>Bluetooth terminal</strong>, pick a saved or paired device, and send a command. You can pause automatic time replies for that device only.</p>
 
+  <h2>Change Wi-Fi</h2>
+  <p>Connect to your board over Bluetooth and tap <strong>Change Wi-Fi</strong>. Every time you do, a warning appears before the Wi-Fi form opens. Your network name and password are sent over Bluetooth, which may not be encrypted, so use this feature only on your own devices. The board needs firmware that supports this feature, and a wrong password can leave the board offline. Tap <strong>I Agree</strong> to open the form. If you tap <strong>Cancel</strong>, press Back, or close the warning, nothing is sent.</p>
+  <p>With the board running the matching <a href="https://github.com/jojo90123/bt-sync-terminal/tree/main/firmware">firmware examples on GitHub</a>, Change Wi-Fi supports:</p>
+  <ul>
+    <li><a href="https://github.com/jojo90123/bt-sync-terminal/tree/main/firmware/examples/esp32_ble_time"><strong>ESP32 or ESP32-C3</strong></a> over Bluetooth Low Energy.</li>
+    <li><a href="https://github.com/jojo90123/bt-sync-terminal/tree/main/firmware/examples/hm10_wifi"><strong>Arduino with an HM-10</strong></a> and a separate ESP-01 Wi-Fi module.</li>
+    <li><a href="https://github.com/jojo90123/bt-sync-terminal/tree/main/firmware/examples/hc05_request"><strong>Arduino with an HC-05 or HC-06</strong></a> and a separate ESP-01 Wi-Fi module.</li>
+    <li><a href="https://github.com/jojo90123/bt-sync-terminal/tree/main/firmware/examples/esp32_espat_bridge"><strong>An ESP-AT module</strong></a> connected through an ESP32 Bluetooth bridge.</li>
+  </ul>
+  <p>The ESP32 and Arduino sketches can save up to four networks. USB serial is not supported for this feature. The ESP32 sketches have not been compiled or tested on hardware yet. See the <a href="https://github.com/jojo90123/bt-sync-terminal/tree/main/firmware">firmware instructions and wiring notes</a> before uploading a sketch, and the <a href="../privacy/">privacy policy</a> for how your network details are handled.</p>
+  <p><strong>C&amp;C Tech LLC is not responsible for any damage, data loss, device malfunction, or network problems resulting from use of this feature. Use at your own risk.</strong></p>
+
   <h2>Commands</h2>
   <ul>
     <li><code>T</code> or <code>TIME</code>: time as <code>T hh:mm:ss</code></li>
